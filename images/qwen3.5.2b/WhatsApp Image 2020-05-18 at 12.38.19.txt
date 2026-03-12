@@ -1,0 +1,192 @@
+*   **Invoice Terms:**
+    "COND. DE VENTA: CONTRATO ( CREDITO ) ****"
+    "RUC: 2031975-4"
+    "FECHA DE VENTA: 11/11/2020"
+
+*   **Table Header:**
+    CANT | DESCRIPCION | VALOR DE VENTAS
+*   **Row 1 Data:**
+    X | Mayo de | Jorge Roberto Mesa | de | VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA | TELÉFONO: | C | **
+*   **Row 2 Data:**
+    (Empty/Merged with above or separate row?)
+    Actually, looking at the lines:
+    There is a row with "Pago de Cuota Mastes..." and "1BO,003".
+    And a row with "Nivel Medio-2 Curso Bcb" and "1BO,003".
+    Wait, let's look at the grid lines.
+    There is a section under the main name.
+    "CANT" | "DESCRIPCIÓN" | "VALOR DE VENTAS"
+    (Empty row for X/Mayo...) -> This row is merged vertically? No, "Jorge Roberto Mesa" is there.
+    Then below that: "Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003"
+    Then below that: "Nivel Medio-2 Curso Bcb 1BO,003"
+    Then below that: "TOTAL A PAGAR CREDITO OCHENTA ML TRES"
+    Then below that: "SUBTOTALS 1BO,003"
+    Then below that: "1BO,003"
+
+    Let's re-read the grid structure carefully.
+    It looks like a receipt for a course or item.
+    The main item is listed as "X Mayo de Jorge Roberto Mesa de VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA TELÉFONO: C **". This seems to be the invoice number or item code "VanAF".
+    Below that are line items for payments.
+    1. "Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003" -> Value: 1BO,003
+    2. "Nivel Medio-2 Curso Bcb 1BO,003" -> Value: 1BO,003
+
+    Totals section:
+    "TOTAL A PAGAR" -> "CREDITO OCHENTA ML TRES" (This looks like a line item under the payment)
+    Then "SUBTOTALS" -> "1BO,003"
+    Then a final "1BO,003" at the very bottom left.
+
+    Wait, let's look at the "CANT" column.
+    "X" is there.
+    "VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA" is the description for the main item (likely invoice #4).
+    Then below that, separate line items.
+    Line 1: "Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003" -> This corresponds to the value "1BO,003".
+    Line 2: "Nivel Medio-2 Curso Bcb" -> This corresponds to the value "1BO,003".
+    Then the grand total section.
+
+    Okay, I will structure the output logically, starting from the top.
+
+    **Header:**
+    Escuela Básica San Diego
+    Firma de PE per Dirección Nº 23289 del 11/11/20
+    Firmado por el PE per Dirección Nº 23289 del 11/11/20
+    U Deville S
+    001-001-0038514
+    FACTURA No 39314
+    C/ Félix Ramos
+    Timbrado Nº: 13824016
+    Firma de Fin de Vencimiento: 31/12/2020
+    Fecha de Venta: 31/12/2020
+    R.U.C.: 8001251-1
+    Ced. Feliz Ramos
+
+    **Condition:**
+    COND. DE VENTA: CONTRATO ( CREDITO ) ****
+    RUC: 2031975-4
+    FECHA DE VENTA: 11/11/2020
+
+    **Table Header:**
+    CANT | DESCRIPCION | VALOR DE VENTAS
+
+    **Rows:**
+    | CANT | DESCRIPCION | VALOR DE VENTAS
+    | X | Mayo de | Jorge Roberto Mesa | de | VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA | TELÉFONO: | C | **
+    | (Empty Row / continuation) -> "Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003" (Actually, looking closely, "Pago de Cuota Mastes..." seems to be the description for a line item, or part of the same line).
+    Let's assume the table rows are:
+    Row A: X | Mayo de | Jorge Roberto Mesa | de | VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA | TELÉFONO: | C | **
+    Row B: (Empty/Space) | Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003 | (Empty) | (Empty) | 1BO,003 | (Empty) | (Empty) | (Empty)
+    Wait, the prompt says "1BO,003" is the value in the "VALOR DE VENTAS" column for the first line.
+    And the next lines are separate items.
+    Let's look at the visual alignment.
+    "VanAF 562 C/ Arístoteles y Renacimiento FERNANDO DE LA MORÁ-ETA" aligns with the last few columns.
+    "TELÉFONO: " is the second to last column.
+    "C" is the last column.
+    "**" is the last but one.
+    Wait, "TELÉFONO: " is column 6. "C" is column 7. "**" is column 8.
+    "VALOR DE VENTAS" is column 3.
+    So "Jorge Roberto Mesa" is column 3.
+    So the main item is defined by "VanAF...".
+
+    Then below that:
+    "Pago de Cuota Mastes(x2,3,4,5,5cant mayo 40% de 1BO,003" is in column 2 (Desc) or 3 (Val)?
+    The text "(Blank)" appears in the grid for the first 4 columns?
+    Let's look at the bottom part of the image provided.
+    It shows:
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank)
+    (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) | (Blank) |

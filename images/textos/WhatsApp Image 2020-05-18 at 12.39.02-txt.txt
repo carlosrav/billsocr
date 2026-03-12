@@ -1,0 +1,26 @@
+```json
+{
+  "F": "Escuela Baica Ne 8495\n*WITHOUT FRONTIERS INTERCONTINENTAL COLLEGE*\nDERFIDIENTE DE LA ASOCIACIÓN CIVIL ESQUELA TEOCONICA DE ADMINISTRACIÓN\nEmpleo Superior Ne Universitario POLICONIZACIÓN\nEmpleo Superior Académico Fermínio Kernos\nResponsario Jurídico de Institución Estatística Norte de Luco\nResponsario Jurídico de Institución Estatística Norte de Luco\nResponsario Jurídico de Institución Estatística Norte de Luco\nAyura 1750 c/ Capitán Rivas - Tel.: (021) 5752767 - Fernando de la Mora - Paraguay",
+  "Titularde N°": "13824046",
+  "Fecha de Nombre de la Mora": "16/12/2019",
+  "Fecha de Fecha de Vigencia": "12/2020",
+  "RUC: "80012151-1",
+  "FACTURA Nº": "38513",
+  "Cir Felix Ramo": "",
+  "Fecha de emisión": "1B de Mayo",
+  "Nombre o Reason Social": "Jorge Roberto Meza",
+  "Dirección": "Nueva 562 C/ Aristoteles Y Renacimiento",
+  "Nueva de Renacimiento": "562 C/ Aristoteles Y Renacimiento",
+  "DESCRIPCIÓN": "1\nRemera Diaria-talle P\nNivel Media-2\nCurso Bcb",
+  "VALOR DE VENTAS": {
+    "EXENTAS": "5%",
+    "10%": "60,000"
+  },
+  "SUBTOTALES": {
+    "TESENTA MIL": "",
+    "60,000": "60,000"
+  },
+  "TOTAL A PAGAR": "",
+  "LIQUIDACIÓN DEL NVA": "6%"
+}
+```

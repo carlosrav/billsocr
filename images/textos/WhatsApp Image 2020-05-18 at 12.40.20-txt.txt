@@ -1,0 +1,24 @@
+```json
+{
+  "F": "INTERNACIONAL DERECHO ENTRADA",
+  "Escuela Basica Nº 8699": "Escuela Basica Nº 8699",
+  "MÍNDOUTOR FRONTIERS INTERCONTINENTAL COLLEGE": "MÍNDOUTOR FRONTIERS INTERCONTINENTAL COLLEGE",
+  "DEPENDENTE DE LA ACIÓN CIVIL ESQUELA TECHNOLOGICA CLÍNICA DE ESPAÑA": "DEPENDENTE DE LA ACIÓN CIVIL ESQUELA TECHNOLOGICA CLÍNICA DE ESPAÑA",
+  "Empleo Especial para los Lunes Progresivos Tecnológico": "Empleo Especial para los Lunes Progresivos Tecnológico",
+  "Empleo Especial para los Lunes Progresivos Tecnológico": "Empleo Especial para los Lunes Progresivos Tecnológico",
+  "Personaje Judicial de Instituto Educativo sin fines de利润": "Personaje Judicial de Instituto Educativo sin fines de利润",
+  "Personaje Judicial de Instituto Educativo sin fines de利润": "Personaje Judicial de Instituto Educativo sin fines de利润",
+  "Ayre 1750 C/ Capitán Rivas - Tel.: (021) 575276/7 - Fernando de la Roca - Paraguay": "Ayre 1750 C/ Capitán Rivas - Tel.: (021) 575276/7 - Fernando de la Roca - Paraguay",
+  "Fecha de emisión": "24 de Abril",
+  "Nombre o Razón Social": "Jorge Roberto Meza",
+  "Dirección": "Vienas 562 C/ Aristoteles Y Renacimiento",
+  "Nota de Remisión": "Vienas 562 C/ Aristoteles Y Renacimiento",
+  "COND. DE VENTA: CONTAO ( ) DIRECCIÓN": "COND. DE VENTA: CONTAO ( ) DIRECCIÓN",
+  "RUC:": "2031975-4",
+  "Teléfono": "**",
+  "VALOR DE VENTAS": {
+    "5%": 10%,
+    "10%": 10%
+  }
+}
+```

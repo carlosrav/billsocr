@@ -1,0 +1,14 @@
+```json
+{
+  "CONSULTORA SAN MIGUEL",
+  "Cristino Jara Lopez",
+  "ENRIQUE DOLDAN IBIETA C/ TTE. ROJAS SILVA",
+  "CEL.: (0961) 643 411 - ITA - PARAGUAY",
+  "TIMBRADO N° 12962197",
+  "R.U.C. 422628 - 3",
+  "Fecha Inicio Vigencia 07/09/2018",
+  "Fecha Fin Vigencia 30/09/2019",
+  "N° 001-001- 0001645",
+  "FACTURA"
+}
+```

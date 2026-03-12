@@ -1,0 +1,27 @@
+```json
+{
+  "Defensores": "Defensores Bel Chaco C/ Cerro Correo",
+  "RUD": "BODOMUS",
+  "FARMACIA": "RAMBE GEN",
+  "Casa Central": "Aveda, Defensores Bel Chaco C/ Cerro Correo",
+  "Casa N. 1067": "Sucursal SUC INGAVI",
+  "Campo Via E/ Ingavi 9015": "Campo Via E/ Ingavi 9015",
+  "Tel.": "590455",
+  "WHATEAPP": "0972590455",
+  "DIRECTO": "#590455",
+  "EMAIL": "FTINDAVIBDEFENSDRESSA.COM.PY",
+  "FACTURA CONTADO": "Pago EFECTIVO",
+  "Timbrado No": "13877634",
+  "Fecha Autorizaciones": "01-02-2020",
+  "Fecha Fin Vigencia": "20-FEB-2021",
+  "Mno.:000-006-0015700",
+  "Fecha: 25/04/2020 16:00:30",
+  "Vendedor/az": "XAREN MATILDE",
+  "Cliente: JORRE ROBERTO MEZA",
+  "CI.": "2031998",
+  "RUD": "2031975-4",
+  "TEL": "0993307324",
+  "DIR": "VIENA562ENTRE ARISTOTELE Y REN CIMIENTO",
+  "Cant.- Producto Prec.Unit. Desc. - Total": "1,00 KITADOL 200 MG SUSP. PE 23.600 5.900 17.700 IVA:5% 1,00 LOREAL ELVIVE AC REP.TO 59.100 5.900 53.200 IVA:10%"
+}
+```

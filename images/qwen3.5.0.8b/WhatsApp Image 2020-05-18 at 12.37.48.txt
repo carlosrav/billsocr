@@ -1,0 +1,15 @@
+```json
+{
+    "fecha_emision": "2020",
+    "timbrado": "13807163",
+    "numero_comprobante": "4",
+    "ruc": "6316642",
+    "contado_credito": "C. I. 6316642",
+    "monto_10": "2",
+    "monto_5": "5",
+    "exento": "2",
+    "iva_general": "1.440.000",
+    "irp_rsp": null,
+    "total": "1.440.000"
+}
+```

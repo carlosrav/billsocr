@@ -1,0 +1,38 @@
+```json
+{
+    "universidadad tecnica de comercializacion y desarrollo utcd edu.py": {
+        "asunción - paraguay": "www.utcd.edu.py",
+        "yoy de 2020": "CONDICION DE VENTA CONTADO X CREDITO | RUC o C1: 2031975-4 Telefono Unidad Pedagogica ECO COLEGIO Carrera SEGUNDO CURSO BACHILLERATO CIEF C1: 6316642 Original Alumno",
+        "jorge roberto meza": {
+            "clase de servicios / bienes": {
+                "CUOTA (Feb)": "720.000",
+                "CUOTA (Mar)": "720.000"
+            },
+            "precio unilano": "720.000",
+            "valor de venta": [
+                "5%": "10%"
+            ]
+        },
+        "carranies un millon cuatrocientos cuarenta mil": "1.440.000",
+        "total iva": "1.440.000",
+        "cargo": "no se aceptarán reclamos."
+    },
+    "universidadad tecnica de comercializacion y desarrollo utcd edu.py": {
+        "asunción - paraguay": "www.utcd.edu.py",
+        "yoy de 2020": "CONDICION DE VENTA CONTADO X CREDITO | RUC o C1: 2031975-4 Telefono Unidad Pedagogica ECO COLEGIO Carrera SEGUNDO CURSO BACHILLERATO CIEF C1: 6316642 Original Alumno",
+        "jorge roberto meza": {
+            "clase de servicios / bienes": {
+                "CUOTA (Feb)": "720.000",
+                "CUOTA (Mar)": "720.000"
+            },
+            "precio unilano": "720.000",
+            "valor de venta": [
+                "5%": "10%"
+            ]
+        },
+        "carranies un millon cuatrocientos cuarenta mil": "1.440.000",
+        "total iva": "1.440.000",
+        "cargo": "no se aceptarán reclamos."
+    }
+}
+```

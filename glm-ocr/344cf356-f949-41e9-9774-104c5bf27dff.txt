@@ -1,0 +1,12 @@
+```json
+{
+    fecha_emision: "25/10/2023",
+    timbrado: "12356879",
+    numero_comprobante: "001-001-0013897",
+    ruc: "12345678-7",
+    contado_credito: "",
+    monto_10: "",
+    monto_5: "",
+    exento: ""
+}
+```

@@ -1,0 +1,13 @@
+```json
+{
+    "fecha_emision": "18/12/2019",
+    "timbrado": "13824046",
+    " numero_comprobante": "001-001-0038514",
+    "ruc": "2031975-4",
+    "contado_credito": "",
+    "monto_10": "",
+    "monto_5": "",
+    "exento": "",
+    "total": ""
+}
+```

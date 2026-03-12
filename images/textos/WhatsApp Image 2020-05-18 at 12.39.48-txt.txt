@@ -1,0 +1,22 @@
+```json
+{
+    "COLEGIO SALESIANO "SANTA ANA"": {
+        "TIMBRADO Nº": "13813834",
+        "UNIDAD INTERNA de la "Società Salesiana del Paraguay": "",
+        "AIT. "T. de la Rendida Nº": "10390 de la Bub Bierente de E. Tebacón",
+        "Emergenza secundaria de formación general": "",
+        "2 de Mayo c/ San Francisco y Av Yhapurundy": "Teléfono: 585 367",
+        "Fernando o Razon Social": "000235 - Jorge Roberto Mendez",
+        "COD.": "",
+        "CANT": "10011",
+        "DESCRIPCIÓN": "Cuarta Mesa Abil2020",
+        "PRECIO UNITARIO": "",
+        "VALOR DE VENTA": "",
+        "Eveantes": "00 %",
+        "TOTAL": "47 500"
+    },
+    "RUC": "80031331 - 3",
+    "Jefe de Ugeña 11/Desembre2019": "",
+    "Fin de Ugeña 31/Desembre2020": "FACTURA 24716"
+}
+```

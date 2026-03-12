@@ -1,0 +1,30 @@
+```json
+{
+  "COLEGIO SALESIANO "SANTAANA"": {
+    "TRANSPORTE NÚMERO": "8001331-2",
+    "RICC: 8001331-2",
+    "TELFONO": "+(70) 23007",
+    "FACTURA": "FACTURA",
+    "Nº 001-001": "0025097",
+    "CODO": "001",
+    "CANT": "1",
+    "DESCRIPCIÓN": "PRICADO UNITANO EXTRAITO PESO TOTAL",
+    "VALOR DE VENTA": "190.000 - 40.500",
+    "Nombre o Razon Social": "Nombre o Razon Social",
+    "Domicilio": "Domicilio"
+  },
+  "COLEGIO SALESIANO "SANTAANA"": {
+    "TRANSPORTE NÚMERO": "8001331-2",
+    "RICC: 8001331-2",
+    "TELFONO": "+(70) 23007",
+    "FACTURA": "FACTURA",
+    "Nº 001-001": "0025098",
+    "CODO": "002",
+    "CANT": "1",
+    "DESCRIPCIÓN": "PRICADO UNITANO EXTRAITO PESO TOTAL",
+    "VALOR DE VENTA": "190.000 - 40.500",
+    "Nombre o Razon Social": "Nombre o Razon Social",
+    "Domicilio": "Domicilio"
+  }
+}
+```

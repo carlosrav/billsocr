@@ -1,0 +1,30 @@
+```json
+{
+    "FECHA DE EMISION": "C1 de Febrero de 2021",
+    "COND. DE VENTA": "CONTADO",
+    "RUC / C.I.": "80097182-5",
+    "NOTA DE REMISION N°": "",
+    "NOMBRE O RAZON SOCIAL": "Fundación Grap",
+    "DIRECCION": "TELEFONO": "",
+    "CANT.": [
+        {
+            "DESCRIPCIÓN": "Elaboración de proyectos para Parimentación Asfaltrica.",
+            "Precio Unitario": "",
+            "Exentas": "",
+            "5%": "",
+            "10%": "19.000.000"
+        },
+        {
+            "DESCRIPCIÓN": "Elaboración de proyecto plora empedrado con Plazilla de Costo y Ejección.",
+            "Precio Unitario": "",
+            "Exentas": "",
+            "5%": "",
+            "10%": "23.000.000"
+        }
+    ],
+    "SUBTOTALES": "",
+    "TOTAL A PAGAR": "Cuarenta y dos millones de Guaranies",
+    "LIQUIDACION DEL IVA (5%)": "10%",
+    "TOTAL IVA": "3.818.182"
+}
+```

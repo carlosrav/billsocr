@@ -1,0 +1,13 @@
+```json
+{
+    "fecha_emision": "2021-09-30",
+    "timbrado": "14330780",
+    " numero_comprobante": "918088-5",
+    "ruc": "918088-5",
+    "contado_credito": "",
+    "monto_10": "19.000.000",
+    "monto_5": "",
+    "exento": "",
+    "total": "42.000.000"
+}
+```

@@ -1,0 +1,13 @@
+```json
+{
+    "DISTRIBUIDORA": "Santo Domingo",
+    "DEEMERIDO": "AL POR MAYOR DE ARTICULOS DE PERRETERIA Y CALERIDO",
+    "Ruta Regente R. Benitez N° 323",
+    "Cel. 0871 300 088 - Yacarey - Pilarbeque - Paraguay",
+    "TIMBRADO Nº": "14147831",
+    "Fecha Inicio Vigencia": "22/Junio/2020",
+    "Fecha Fin Vigencia": "30/Junio/2021",
+    "RUC": "4572993-0",
+    "FACTURA": "001-001- Nº 0005477"
+}
+```

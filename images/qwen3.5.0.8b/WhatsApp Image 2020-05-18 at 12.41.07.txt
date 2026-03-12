@@ -1,0 +1,15 @@
+```json
+{
+    "fecha_emision": "24/04/2020",
+    "timbrado": "13953476",
+    "numero_comprobante": "004-001-5",
+    "ruc": "12345678-7",
+    "contado_credito": "Credito",
+    "monto_10": 31500,
+    "monto_5": 0,
+    "exento": 0,
+    "iva_general": 31500,
+    "irp_rsp": null,
+    "total": 42900
+}
+```

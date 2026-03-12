@@ -1,0 +1,12 @@
+```json
+{
+  "Escuela Blanca N° 0609": "WITHOUT FRONTIERS INTERCONTINENTAL COLLEGE* DEFENDIRTE DE LA ASCIACION CIVIL SEBUDA RENOLOGICA DE ADMINISTRACION Económica Superior No Universitario (equivalente SOCIAL Económico Secundario de Fronteiro Educativo sin fines de lucro) reconocido por el EF por Dereo N° 2328 del 11/11/2020",
+  "Ayuda 1750/g": "Capitán Rivas - Tel.: (021) 575.276/7 - Fernando de la Mora - Paraguay",
+  "Fecha de emisión": "1B de Mayo de 2020",
+  "Nombre o Razón Social": "Jorge Roberto Meza",
+  "Dirección": "Vienas 562 C/ Aristoteles Y Renaciasiento\nNota de Renación N°",
+  "CANT": "DESCRIPCIÓN",
+  "Pago de Cuota Mes(es)2,3,4,5-canc maya 40% desc 1B0,003",
+  "Nivel Medio-2| Cursa Bcb": "1B0,003"
+}
+```

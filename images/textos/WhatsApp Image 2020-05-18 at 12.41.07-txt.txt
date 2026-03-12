@@ -1,0 +1,40 @@
+```json
+{
+  "Farma Life Delivery sin costo": {
+    "de Nicol Beatriz Gauto Arguello": "Casa Central: Libertad e/ Luis Andrada\nTelf.: (021) 683 350 - Cel.(0981) 966 865\nSucursal 3: Ingavi N° c/Santa Carolina\nTel.:(021) 573 046 - Cel.:(0985) 801 566"
+    },
+    "Timbrado N°": "13953476",
+    "Fecha Inicio Vigencia 21 febrero de 2020": "24 de Abril de 2020",
+    "Válido hasta 28 febrero de 2021": "RUC: 4705733 - 5",
+    "FACTURA": "0024500",
+    "Fecha de Emisión": "24 de Abril de 2020",
+    "Condición de Venta: Contado",
+    "Crédito": "X",
+    "R.U.C. o C.I. N°": "2031975 - 4",
+    "Nota de Remisión N°": "004-001-24500",
+    "Nombre o Razón Social": "JORGE ROBERTO MEZA",
+    "Dirección": "Teléfono": "",
+    "CANT.": [
+      {
+        "DESCRIPTION": "AUNOL SHAMPOO 160 x 60 ml",
+        "PRECIO UNITARIO": "37500",
+        "EXENTAS": "0",
+        "5%": "0",
+        "10%": "31,200"
+      },
+      {
+        "DESCRIPTION": "POLYANA CREMA DEO BOUQUET X",
+        "PRECIO UNITARIO": "14046",
+        "EXENTAS": "0",
+        "5%": "0",
+        "10%": "11,700"
+      }
+    ],
+    "SUB TOTALES": "42,900",
+    "TOTAL A PAGAR": "0",
+    "Cuarenta y Dos Mil Novecientos Guaranias": "3,000",
+    "LIQUIDACION DEL IVA": "5%",
+    "TOTAL IVA": "3,000"
+  }
+}
+```

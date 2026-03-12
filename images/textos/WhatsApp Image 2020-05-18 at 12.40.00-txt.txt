@@ -1,0 +1,31 @@
+```json
+{
+  "COLEGIO SALESIANO "SANTA ANA" TIMBRADO Nº 13813834",
+  "Unidad interna de la "Sociedad Salesiana del Paraguay",
+  "Art. 1* de la Rebolución Nº 02005 de la Sub Secretaría de E. Tributación",
+  "Enseñanza precoz, primaria",
+  "Enseñanza precoz, primaria de Remisión general",
+  "2 de Mayo o San Francisco y Av. Yapurundy",
+  "Telfono: 855 367",
+  "Fernando de la Mora, Paraguay",
+  "Entrada Religiosa, Educativa, Sin Fines de Lucre",
+  "Recolecta por el M.E.C. Oyj",
+  "Domicilio por el M.E.C. Oyj",
+  "Nº 001-001- 0024717",
+  "Fecha: 20319734",
+  "Condic de venta: Contado ( )",
+  "Crédito ( )": "000255 - Jorge Roberto Mesa",
+  "Nombre o Razón Social: RUC o CLIN:",
+  "Dirección: Telfono:",
+  "COD.": "",
+  "DURACNT": "1",
+  "CUENTA NACIONAL 2020",
+  "DESCRIPIÓN": "PRECIO UNITARIO",
+  "EXENTAS": "5%",
+  "10%": "47.500",
+  "Subtotales": "",
+  "Total a Pagar": "",
+  "Liquidación del IVA (5%)": "10%",
+  "Total IVA": "47.500"
+}
+```

@@ -1,0 +1,47 @@
+```json
+{
+  "Defensores S.A.",
+  "RUC: 00029029-4",
+  "FARMACIA - RANDOS GEN",
+  "Casa Central",
+  "Auda. Defensores Del Chaco C/ Carro Cor a Cass M. 1867",
+  "Sucursal SUC INDAVI",
+  "Casa Via F/ Inglés 9015",
+  "Tel: 590455",
+  "WHATSAPP: 0972590455",
+  "DIRECTO: 4590455",
+  "EMAIL: FTINGAIVIBEFENGORRE56.COM.FY",
+  "FACTURA CONTADO",
+  "Pago: EFFECTIVO",
+  "Tembrado Mos. 13077434",
+  "Fecha: Autorización: 01-02-2020",
+  "Fecha Fin Vigencia: 01-14-2021",
+  "Mon: 000-004-0005847",
+  "Fechas: 05/03/2020 14:59:30",
+  "Vendedor/ar: LORENA",
+  "Cliente: JORGE ROBERTO HEZA"
+
+  "CX.: 2031975"
+  "RUC: 2031975-4"
+  "TEL: 0993307324"
+  "DIR: VIENA562ENTRE ARISTOTELE Y REN CIMIENTO"
+
+  "Cant.- Producto Prec.Unit. Desc.- Total"
+  "-----------------------------------------"
+  "1,00 KITADOL FORTE CAJA X 20\n13.910 3.510 10.400 IVA:5%"
+  "2,00 CORTAGRIP D/N SOBRES X\n0.500 4.200 12.800 IVA:5%"
+  "Sub-Total --> 23.200\nTotal --> 23.200"
+  "======================"
+  "Ahorro con su Compra Gs. 7.710"
+
+  "LIQUIDACION IVA:"
+    "IVA 5%: 1.105"
+    "IVA 10%: 0"
+    "TOTAL IVA: 1.105"
+
+  "Cant. Puntos Generados: 2"
+    "Puntos Acumulados: 446"
+  "Gracias por su visita, lo esperamos.-"
+  "Orig.: Cliente Duplic. Archivo Trib."
+}
+```

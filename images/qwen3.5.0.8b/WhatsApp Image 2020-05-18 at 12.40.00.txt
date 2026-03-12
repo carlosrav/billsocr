@@ -1,0 +1,14 @@
+```json
+{
+    "fecha_emision": "25/10/2021",
+    "timbrado": "13813834",
+    "numero_comprobante": "5,495 TOTAL IVA",
+    "ruc": "12345678-7",
+    "contado_credito": "",
+    "monto_10": 47.5,
+    "monto_5": 47.5,
+    "exento": null,
+    "iva_general": 47.5,
+    "total": 47.5
+}
+```

@@ -1,0 +1,192 @@
+﻿python : [33mChecking 
+connectivity to the 
+model hosters, this 
+may take a while. To 
+bypass this check, set 
+`PADDLE_PDX_DISABLE_MOD
+EL_SOURCE_CHECK` to 
+`True`.[0m
+En línea: 1 Carácter: 1
++ python 
+chepaddleocr.py > 
+output_log.txt 2>&1
++ ~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : 
+NotSpecified: ([3    
+3mChecking c... to `Tr 
+   ue`.[0m:String) 
+[], R    emoteException
+    + 
+FullyQualifiedErrorI   
+ d : NativeCommandError
+ 
+C:\Users\HP\Documents\a
+ntigravity\misproyectos
+\ocrtest\chepaddleocr.p
+y:51: 
+DeprecationWarning: 
+The parameter 
+`use_angle_cls` has 
+been deprecated and 
+will be removed in the 
+future. Please use `use
+_textline_orientation` 
+instead.
+  ocr = PaddleOCR(use_a
+ngle_cls=True, 
+lang='es')
+INFORMACIÓN: no se 
+pudo encontrar ningún 
+archivo para los 
+patrones dados.
+C:\Users\HP\AppData\Loc
+al\Programs\Python\Pyth
+on313\Lib\site-packages
+\paddle\utils\cpp_exten
+sion\extension_utils.py
+:712: UserWarning: No 
+ccache found. Please 
+be aware that 
+recompiling all source 
+files may be required. 
+You can download and 
+install ccache from: ht
+tps://github.com/ccache
+/ccache/blob/master/doc
+/INSTALL.md
+  warnings.warn(warning
+_message)
+[32mCreating model: ('
+PP-LCNet_x1_0_doc_ori',
+ None)[0m
+[32mModel files 
+already exist. Using 
+cached files. To 
+redownload, please 
+delete the directory 
+manually: `C:\Users\HP\
+.paddlex\official_model
+s\PP-LCNet_x1_0_doc_ori
+`.[0m
+WARNING: Logging 
+before 
+InitGoogleLogging() is 
+written to STDERR
+I0310 00:00:03.118173 
+48368 
+onednn_context.cc:81] 
+oneDNN v3.6.2
+[32mCreating model: 
+('UVDoc', None)[0m
+[32mModel files 
+already exist. Using 
+cached files. To 
+redownload, please 
+delete the directory 
+manually: `C:\Users\HP\
+.paddlex\official_model
+s\UVDoc`.[0m
+[32mCreating model: ('
+PP-LCNet_x1_0_textline_
+ori', None)[0m
+[32mModel files 
+already exist. Using 
+cached files. To 
+redownload, please 
+delete the directory 
+manually: `C:\Users\HP\
+.paddlex\official_model
+s\PP-LCNet_x1_0_textlin
+e_ori`.[0m
+[32mCreating model: ('
+PP-OCRv5_server_det', 
+None)[0m
+[32mModel files 
+already exist. Using 
+cached files. To 
+redownload, please 
+delete the directory 
+manually: `C:\Users\HP\
+.paddlex\official_model
+s\PP-OCRv5_server_det`.
+[0m
+[32mCreating model: ('
+latin_PP-OCRv5_mobile_r
+ec', None)[0m
+[32mModel files 
+already exist. Using 
+cached files. To 
+redownload, please 
+delete the directory 
+manually: `C:\Users\HP\
+.paddlex\official_model
+s\latin_PP-OCRv5_mobile
+_rec`.[0m
+C:\Users\HP\Documents\a
+ntigravity\misproyectos
+\ocrtest\chepaddleocr.p
+y:75: 
+DeprecationWarning: 
+Please use `predict` 
+instead.
+  result = 
+ocr.ocr(img_path)
+Inicializando PaddleOCR (esto puede descargar modelos la primera vez)...
+Se encontraron 18 imßgenes para procesar.
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.37.48.jpeg -> WhatsApp Image 2020-05-18 at 12.37.48.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.37.48.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.38.19.jpeg -> WhatsApp Image 2020-05-18 at 12.38.19.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.38.19.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.39.02.jpeg -> WhatsApp Image 2020-05-18 at 12.39.02.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.39.02.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.39.20.jpeg -> WhatsApp Image 2020-05-18 at 12.39.20.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.39.20.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.39.48.jpeg -> WhatsApp Image 2020-05-18 at 12.39.48.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.39.48.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.40.00.jpeg -> WhatsApp Image 2020-05-18 at 12.40.00.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.40.00.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.40.20.jpeg -> WhatsApp Image 2020-05-18 at 12.40.20.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.40.20.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.41.07.jpeg -> WhatsApp Image 2020-05-18 at 12.41.07.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.41.07.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.41.35.jpeg -> WhatsApp Image 2020-05-18 at 12.41.35.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.41.35.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.41.52.jpeg -> WhatsApp Image 2020-05-18 at 12.41.52.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.41.52.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.42.02.jpeg -> WhatsApp Image 2020-05-18 at 12.42.02.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.42.02.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.42.45.jpeg -> WhatsApp Image 2020-05-18 at 12.42.45.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.42.45.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.43.26.jpeg -> WhatsApp Image 2020-05-18 at 12.43.26.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.43.26.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 12.43.58.jpeg -> WhatsApp Image 2020-05-18 at 12.43.58.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 12.43.58.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-18 at 13.47.44.jpeg -> WhatsApp Image 2020-05-18 at 13.47.44.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-18 at 13.47.44.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-22 at 15.55.44.jpeg -> WhatsApp Image 2020-05-22 at 15.55.44.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-22 at 15.55.44.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-26 at 09.20.08.jpeg -> WhatsApp Image 2020-05-26 at 09.20.08.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-26 at 09.20.08.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Procesando con PaddleOCR: WhatsApp Image 2020-05-26 at 09.29.10.jpeg -> WhatsApp Image 2020-05-26 at 09.29.10.txt
+  [ERROR] Procesando images\aprocesar\WhatsApp Image 2020-05-26 at 09.29.10.jpeg: (Unimplemented) ConvertPirAttribute2RuntimeAttribute not support [pir::ArrayAttribute<pir::DoubleAttribute>]  (at ..\paddle\fluid\framework\new_executor\instruction\onednn\onednn_instruction.cc:118)
+
+Proceso finalizado.

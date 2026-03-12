@@ -1,0 +1,29 @@
+```json
+{
+    "COLEGIO SALESIANO "SANTA ANA"": {
+        "TIMBRADO Nº": "13813834",
+        "Unidad Interna de la "Sociedad Salesiana del Paraguay": {
+            "Apt. 1* de la Residución Nº": "90905 de la Sub Secretaría de E. Tribunado",
+            "Emisión presencial, privada",
+            "Emisión asociada de fomencio general",
+            "2 de Mayo cl San Francisco y Av. Ybapurundy"
+        },
+        "Teléfono": "585 367",
+        "Fernando de la Mora, Paraguay",
+        "Fernando Religiosa, Educativa, Sin Freses de Luz",
+        "Recrucción por el M.E.C. y el Oribado de San Lorenzo",
+        "Domicilio Nº": "13813805",
+        "4 de Mayo de 2020",
+        "Fecha": "2031975-4",
+        "Nombre o Razón Social": "000235 - Jorge Robles",
+        "Dirección": "Teléfono:"
+    },
+    "Nº 001-001-0024808": {
+        "COD": "Quince Mill",
+        "CANT IDDCT": "1",
+        "DESCRIPCIÓN": "Lote 81 MARCO",
+        "PRECIO UNITARIO": "Evalor de Venta": "5%",
+        "VALOR DE VENTA": "15.0000"
+    }
+}
+```

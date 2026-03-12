@@ -1,0 +1,13 @@
+```json
+{
+    "fecha_emision": "26 de Mayo de 2020",
+    "timbrado": "201307-4",
+    "numero_comprobante": "RUC 8001331-2",
+    "ruc": "0025097",
+    "contado_credito": "1",
+    "monto_10": "190.000",
+    "monto_5": "40.500",
+    "exento": "10%",
+    "total": "230.500"
+}
+```

@@ -1,0 +1,53 @@
+```json
+{
+  "SALEMNA RETAIL S.A.",
+  "COMERCIO AL FOR MENOR",
+  "Ruc : 80022106-0",
+  "DASA DENTRAL",
+  "RUTA MDAL.ESTIGAARIBIA KM 9.5",
+  "505685",
+  "SAN LORENZO"
+
+  "*** IVA INCLUDED ***",
+  "TIMORADO 13552515",
+  "Valido desde 31/07/2019",
+  "Valido hasta 31/07/2020"
+
+  "FACTURA CONTADO NRD 0010620048140"
+  "**************************************************************"
+  "FEEDA: 29/02/2020      HORA: 19:41"
+  "CAJERO: 1975-MARIA ARANDA DUARTE"
+  "Día/Sec. NT : 78 / 459"
+
+  "7841000276518 Galak Chocolat 10% 12400"
+  "784321711068 Toddy Light 10% 18000"
+  "2000390000008 Molida De 1-X 5% 0.705 x 34950 24640"
+  "2005941000001 Arafila Env. A 5% 1.085 x 23950 25986"
+  "7840014080444 Leche Fermenta 10% 2950"
+  "7840014002705 Yoshurt Sachet 10% 6250"
+  "7840042000117 Lactolanda Ent 5% 5000"
+  "7840058006844 Pack Frusos Du 10% 15200"
+
+  "Cantidad de Items : 8"
+  "Total a pagar : 111226"
+  "Descuento : -18180"
+  "NETO A PAGAR : 97446"
+  "Total tarjeta : 93046"
+  "Total pagado : 93046"
+  "Cambio : 0"
+
+  "DETALE POR CONCEPTOS"
+  "Total Exentas : 0"
+  "Total Gravadas 5% : 51549"
+  "Total Iva 5% : 2577"
+  "Total Gravadas 10% : 35382"
+  "Total Iva 10% : 3538"
+
+  "Total Gravadas : 86931"
+  "Total Iva : 6115"
+
+  "Ruc/C.1.2031975-4"
+  "Cliente JORGE MEZA"
+  "**************************************************************"
+}
+```

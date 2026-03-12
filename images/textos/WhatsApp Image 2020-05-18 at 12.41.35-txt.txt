@@ -1,0 +1,9 @@
+```json
+{
+  "Deducción Ganancia": "7,172",
+  "Producto Prec.Unit.": "26.700",
+  "Total": "26.700",
+  "Sub-Total": "26.700",
+  "Ahorro con su Compra Gs.": "7,172"
+}
+```

@@ -1,0 +1,7 @@
+quiero un proyecto que use EasyOCR python en EasyOCR.md, que lea la carpeta images\aprocesar y guarde el resultado de lo obtenido en images\easyocrp
+con el nombre del archivo leido pero terminacion txt. el ejecutable cheasyocr.py
+
+
+
+quiero un proyecto que use PaddleOCR python en PaddleOCR.md, que lea la carpeta images\aprocesar y guarde el resultado de lo obtenido en images\paddleocrp
+con el nombre del archivo leido pero terminacion txt. el ejecutable chepaddleocr.py
